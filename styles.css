@@ -83,17 +83,88 @@ nav a[aria-current]
   color: #123e36;
   font-weight: 600;
 }
-.sidebar-note { margin-top: auto; padding-top: 40px; color: #b8ced1; font-size: .875rem; line-height: 1.7; }
-main { flex: 1; min-width: 0; padding: 48px 40px; }
-.eyebrow { font-size: .875rem; letter-spacing: .12em; color: #496b71; font-weight: 600; margin: 0 0 18px; }
-h1 { font-size: 2rem; letter-spacing: -.04em; margin: 0; }
-header p, section > p { color: #536973; line-height: 1.6; }
-.notice { background: #e5efee; padding: 12px 16px; border-radius: 8px; font-size: .875rem; margin: 30px 0 24px; }
-.table-card { background: #fff; border: 1px solid #dbe4e8; border-radius: 12px; overflow: hidden; }
-.table-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px; }
-.table-heading h2 { font-size: 1rem; margin: 0; }
-.table-heading span { font-size: .875rem; color: #536973; white-space: nowrap; }
-.table-scroll { overflow-x: auto; }
+
+.sidebar-note
+{
+  margin-top: auto;
+  padding-top: 40px;
+  color: #b8ced1;
+  font-size: .875rem;
+  line-height: 1.7;
+}
+
+main
+{
+  flex: 1;
+  min-width: 0;
+  padding: 48px 40px;
+}
+
+.eyebrow
+{
+  font-size: .875rem;
+  letter-spacing: .12em;
+  color: #496b71;
+  font-weight: 600;
+  margin: 0 0 18px;
+}
+
+h1
+{
+  font-size: 2rem;
+  letter-spacing: -.04em;
+  margin: 0;
+}
+
+header p, section > p
+{
+  color: #536973;
+  line-height: 1.6;
+}
+
+.notice
+{
+  background: #e5efee;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: .875rem;
+  margin: 30px 0 24px;
+}
+
+.table-card
+{
+  background: #fff;
+  border: 1px solid #dbe4e8;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-heading
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.table-heading h2
+{
+  font-size: 1rem;
+  margin: 0;
+}
+
+.table-heading span
+{
+  font-size: .875rem;
+  color: #536973;
+  white-space: nowrap;
+}
+
+.table-scroll
+{
+  overflow-x: auto;
+}
 table { width: 100%; border-collapse: collapse; text-align: left; font-size: .875rem; }
 th { background: #f7f9fa; color: #536973; font-weight: 600; white-space: nowrap; }
 th, td { padding: 18px 20px; border-top: 1px solid #e6ecef; }
