@@ -12,6 +12,7 @@
 - Concluir a implementação e as verificações proporcionais à mudança antes de apresentar a entrega ao usuário.
 - Ao apresentar uma entrega, explicar o que mudou, como testar e quais limitações permanecem.
 - Em cada entrega, apresentar um roteiro para revisão do código: principais mudanças por arquivo, finalidade das funções e regras relevantes, links com linhas e exemplos de comportamento esperado. Explicar em linguagem adequada a quem conhece JavaScript e está aprendendo a desenvolver o sistema.
+- Entregar e explicar uma funcionalidade por vez. Na revisão, apresentar pequenos trechos e explicar a sintaxe, os termos e os métodos utilizados antes de avançar, com exemplos de entrada e saída. Distinguir nomes escolhidos para variáveis, opções de APIs (como 'NFD') e sintaxes da linguagem (como expressões regulares). Aguardar a revisão e aprovação da funcionalidade atual antes de seguir para outra.
 - Aguardar a aprovação explícita do usuário sobre a entrega antes de fazer commit ou push.
 - Solicitações de ajustes não são aprovação. Fazer os ajustes e reapresentar o resultado.
 - A aprovação vale somente para a entrega revisada; não autoriza commits de alterações futuras ou alheias.

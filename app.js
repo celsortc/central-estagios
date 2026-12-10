@@ -19,6 +19,8 @@ const candidates = [
 const tableBody = document.querySelector('#candidates');
 const availabilityFilter = document.querySelector('#availability');
 const interestFilter = document.querySelector('#interest');
+const nameSearch = document.querySelector('#name-search');
+const sortOrder = document.querySelector('#sort-order');
 const filters = document.querySelector('.filters');
 const locations = ['Torninos', 'Fazenda Velha', 'Centro'];
 for (const location of locations) {
@@ -28,14 +30,29 @@ for (const location of locations) {
   interestFilter.append(option);
 }
 
+function normalizeName(value) {
+  return value.trim().toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
 function renderCandidates() {
   const availability = availabilityFilter.value;
   const interest = interestFilter.value;
+  const search = normalizeName(nameSearch.value);
   const filtered = candidates.filter(candidate => {
     const matchesTime = !availability || candidate.availability === availability ||
       (candidate.availability === 'Manhã e tarde' && availability !== 'Manhã e tarde');
     const matchesPlace = !interest || candidate.interests.split(', ').includes(interest);
-    return matchesTime && matchesPlace;
+    const matchesName = normalizeName(candidate.name).includes(search);
+    return matchesTime && matchesPlace && matchesName;
+  });
+  filtered.sort((first, second) => {
+    if (sortOrder.value === 'name-asc') return first.name.localeCompare(second.name, 'pt-BR');
+    if (sortOrder.value === 'name-desc') return second.name.localeCompare(first.name, 'pt-BR');
+    const firstDate = first.delivered.split('/').reverse().join('-');
+    const secondDate = second.delivered.split('/').reverse().join('-');
+    return sortOrder.value === 'oldest'
+      ? firstDate.localeCompare(secondDate)
+      : secondDate.localeCompare(firstDate);
   });
   tableBody.replaceChildren();
   for (const candidate of filtered) {
@@ -51,15 +68,18 @@ function renderCandidates() {
     const row = document.createElement('tr');
     const cell = document.createElement('td');
     cell.colSpan = 8;
-    cell.textContent = 'Nenhum candidato encontrado para os filtros selecionados.';
+    cell.textContent = 'Nenhum candidato encontrado para a busca e os filtros selecionados.';
     row.append(cell);
     tableBody.append(row);
   }
   document.querySelector('#candidate-count').textContent = `${filtered.length} de ${candidates.length} candidatos`;
 }
 filters.addEventListener('change', renderCandidates);
+nameSearch.addEventListener('input', renderCandidates);
 filters.addEventListener('submit', event => event.preventDefault());
 filters.addEventListener('reset', () => {
+  nameSearch.value = '';
+  sortOrder.value = 'newest';
   availabilityFilter.value = '';
   interestFilter.value = '';
   renderCandidates();

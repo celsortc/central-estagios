@@ -145,7 +145,7 @@ header p, section > p
   gap: 8px;
 }
 
-.filters select, .filters button
+.filters input, .filters select, .filters button
 {
   font: inherit;
   color: inherit;

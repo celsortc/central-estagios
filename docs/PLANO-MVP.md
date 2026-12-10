@@ -8,7 +8,7 @@ Etapas maiores serão divididas em entregas menores. O roteiro futuro é uma pro
 
 - [x] Menu lateral e lista com dados fictícios — aprovado e publicado no commit `310dde9`.
 - [x] Filtros combinados de horário e local — aprovados pelo usuário.
-- [ ] Busca por nome e ordenação da lista.
+- [x] Busca por nome e ordenação da lista — aprovadas pelo usuário.
 
 ## Cadastro
 
