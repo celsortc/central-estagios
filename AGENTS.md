@@ -3,12 +3,15 @@
 ## Forma de trabalhar
 
 - Comunicar em português do Brasil, com explicações simples e objetivas.
+- No CSS, colocar a chave de abertura na linha seguinte ao seletor, cada propriedade em sua própria linha com indentação de dois espaços e a chave de fechamento em uma linha separada.
 - O usuário conhece JavaScript e deseja aprender durante o desenvolvimento.
 - Implementar uma pequena funcionalidade por vez, com resultado fácil de revisar.
+- Acompanhar as etapas em `docs/PLANO-MVP.md`. Marcar uma etapa como concluída somente após aprovação explícita do usuário; entregas prontas aguardando revisão permanecem desmarcadas.
 - A partir da segunda entrega, limitar cada entrega e futuro commit a no máximo 150 linhas alteradas (adições e remoções). Contar e informar o tamanho antes da revisão; não compactar código para caber no limite. Dividir mudanças maiores em entregas independentes. A primeira entrega de 194 linhas foi aprovada pelo usuário.
 - Antes de implementar, comunicar o escopo da entrega e como ela poderá ser verificada.
 - Concluir a implementação e as verificações proporcionais à mudança antes de apresentar a entrega ao usuário.
 - Ao apresentar uma entrega, explicar o que mudou, como testar e quais limitações permanecem.
+- Em cada entrega, apresentar um roteiro para revisão do código: principais mudanças por arquivo, finalidade das funções e regras relevantes, links com linhas e exemplos de comportamento esperado. Explicar em linguagem adequada a quem conhece JavaScript e está aprendendo a desenvolver o sistema.
 - Aguardar a aprovação explícita do usuário sobre a entrega antes de fazer commit ou push.
 - Solicitações de ajustes não são aprovação. Fazer os ajustes e reapresentar o resultado.
 - A aprovação vale somente para a entrega revisada; não autoriza commits de alterações futuras ou alheias.

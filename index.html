@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
+
 <body>
   <aside>
     <a class="brand" href="#lista">Central de Estágios<span>Gestão de oportunidades</span></a>
@@ -20,23 +22,60 @@
   <main>
     <p class="eyebrow">CANDIDATOS</p>
     <section id="lista" aria-labelledby="list-title">
-      <header><div><h1 id="list-title">Lista de candidatos</h1><p>Encontre o próximo talento para uma oportunidade.</p></div></header>
-      <p class="notice">Prévia com dados fictícios · Cadastro e filtros serão implementados nas próximas entregas.</p>
+      <header>
+        <div>
+          <h1 id="list-title">Lista de candidatos</h1>
+          <p>Encontre o próximo talento para uma oportunidade.</p>
+        </div>
+      </header>
+      <p class="notice">Prévia com dados fictícios · O cadastro será implementado em uma próxima entrega.</p>
+      <form class="filters" aria-label="Filtros de candidatos">
+        <label for="availability">Disponibilidade
+          <select id="availability" aria-describedby="filter-help">
+            <option value="">Todos os horários</option>
+            <option>Manhã</option>
+            <option>Tarde</option>
+            <option>Manhã e tarde</option>
+          </select>
+        </label>
+        <label for="interest">Local de interesse
+          <select id="interest">
+            <option value="">Todos os locais</option>
+          </select>
+        </label>
+        <button type="reset">Limpar filtros</button>
+      </form>
+      <p id="filter-help">Manhã e Tarde também incluem candidatos disponíveis nos dois períodos.</p>
       <div class="table-card">
-        <div class="table-heading"><h2>Candidatos cadastrados</h2><span>3 candidatos</span></div>
+        <div class="table-heading">
+          <h2>Candidatos cadastrados</h2><span id="candidate-count" role="status"></span>
+        </div>
         <div class="table-scroll" role="region" aria-label="Tabela de candidatos" tabindex="0">
           <table>
             <caption class="sr-only">Exemplos fictícios de candidatos a estágio</caption>
-            <thead><tr><th scope="col">Nome</th><th scope="col">Bairro</th><th scope="col">Disponibilidade</th><th scope="col">Locais de interesse</th><th scope="col">Escolaridade</th><th scope="col">Telefone</th><th scope="col">Nascimento</th><th scope="col">Entrega da ficha</th></tr></thead>
+            <thead>
+              <tr>
+                <th scope="col">Nome</th>
+                <th scope="col">Bairro</th>
+                <th scope="col">Disponibilidade</th>
+                <th scope="col">Locais de interesse</th>
+                <th scope="col">Escolaridade</th>
+                <th scope="col">Telefone</th>
+                <th scope="col">Nascimento</th>
+                <th scope="col">Entrega da ficha</th>
+              </tr>
+            </thead>
             <tbody id="candidates"></tbody>
           </table>
         </div>
       </div>
     </section>
     <section id="visao-geral" aria-labelledby="overview-title" hidden>
-      <h1 id="overview-title">Visão geral</h1><p>O resumo dos candidatos será desenvolvido em uma próxima entrega.</p>
+      <h1 id="overview-title">Visão geral</h1>
+      <p>O resumo dos candidatos será desenvolvido em uma próxima entrega.</p>
       <a href="#lista">Consultar lista de candidatos</a>
     </section>
   </main>
 </body>
+
 </html>
