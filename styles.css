@@ -145,7 +145,7 @@ header p, section > p
   gap: 8px;
 }
 
-.filters input, .filters select, .filters button
+.filters input, .filters select, .filters button, .candidate-form input, .candidate-form button, #new-candidate
 {
   font: inherit;
   color: inherit;
@@ -163,6 +163,40 @@ header p, section > p
 #filter-help
 {
   font-size: .875rem;
+}
+
+dialog
+{
+  width: min(560px, calc(100% - 32px));
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid #a8bbc2;
+  border-radius: 12px;
+  padding: 24px;
+  color: inherit;
+}
+
+dialog::backdrop
+{
+  background: #12333b99;
+}
+
+.candidate-form, .candidate-form label
+{
+  display: grid;
+  gap: 12px;
+}
+
+.candidate-form h2, .candidate-form p
+{
+  margin: 0;
+}
+
+.form-actions
+{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .table-card

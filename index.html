@@ -7,6 +7,7 @@
   <title>Central de Estágios</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
+  <script src="registration.js" defer></script>
 </head>
 
 <body>
@@ -26,9 +27,10 @@
         <div>
           <h1 id="list-title">Lista de candidatos</h1>
           <p>Encontre o próximo talento para uma oportunidade.</p>
+          <button id="new-candidate" type="button">Novo candidato</button>
         </div>
       </header>
-      <p class="notice">Prévia com dados fictícios · O cadastro será implementado em uma próxima entrega.</p>
+      <p class="notice">Prévia com dados fictícios · Use dados de teste. O formulário ainda não salva cadastros.</p>
       <form class="filters" aria-label="Filtros de candidatos">
         <label for="name-search">Buscar por nome
           <input id="name-search" type="search" placeholder="Digite parte do nome">
@@ -87,6 +89,32 @@
       <a href="#lista">Consultar lista de candidatos</a>
     </section>
   </main>
+  <dialog id="candidate-dialog" aria-labelledby="registration-title">
+    <form id="candidate-form" class="candidate-form">
+      <h2 id="registration-title">Novo candidato · Dados básicos</h2>
+      <p>Preencha apenas dados de teste. A conferência abaixo não salva o cadastro.</p>
+      <label for="candidate-name">Nome completo
+        <input id="candidate-name" name="name" required maxlength="120" autocomplete="off">
+      </label>
+      <label for="candidate-neighborhood">Bairro
+        <input id="candidate-neighborhood" name="neighborhood" required maxlength="80" autocomplete="off">
+      </label>
+      <label for="candidate-phone">Telefone
+        <input id="candidate-phone" name="phone" type="tel" required maxlength="20" autocomplete="off">
+      </label>
+      <label for="candidate-birth">Data de nascimento
+        <input id="candidate-birth" name="birth" type="date" required>
+      </label>
+      <label for="candidate-delivered">Data de entrega da ficha
+        <input id="candidate-delivered" name="delivered" type="date" required>
+      </label>
+      <p id="registration-feedback" role="status"></p>
+      <div class="form-actions">
+        <button type="submit">Conferir dados</button>
+        <button id="close-registration" type="button">Fechar</button>
+      </div>
+    </form>
+  </dialog>
 </body>
 
 </html>

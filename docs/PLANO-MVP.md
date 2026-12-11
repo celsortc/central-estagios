@@ -12,7 +12,7 @@ Etapas maiores serão divididas em entregas menores. O roteiro futuro é uma pro
 
 ## Cadastro
 
-- [ ] Formulário com dados pessoais e data de entrega da ficha.
+- [x] Formulário com dados pessoais e data de entrega da ficha — aprovado pelo usuário; sem gravação.
 - [ ] Escolaridade: série do ensino médio ou curso e semestre do superior.
 - [ ] Disponibilidade, múltiplos locais e validação dos campos.
 - [ ] Consulta da ficha e edição do cadastro.
@@ -27,3 +27,7 @@ Etapas maiores serão divididas em entregas menores. O roteiro futuro é uma pro
 - [ ] Publicar a primeira versão e validar o uso com a recepção.
 
 Upload direto para o Drive e indicadores da Visão geral ficam para depois do MVP, sujeitos a aprovação.
+
+## Retomada do aprendizado
+
+- [ ] Explicar `reportValidity()` em pequenos trechos antes da próxima funcionalidade.
